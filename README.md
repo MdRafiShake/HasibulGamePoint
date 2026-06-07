@@ -38,6 +38,27 @@ The platform is designed to digitize and simplify game top-up business operation
 
 ---
 
+
+## ⚙️ Installation & Setup
+
+```bash
+# Clone the repository
+git clone https://github.com/MdRafiShake/hasibul-game-point.git
+
+# Navigate to project directory
+cd hasibul-game-point
+
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
+
+
+```
+
+
+
 ## 🛠️ Tech Stack
 
 ### Frontend
