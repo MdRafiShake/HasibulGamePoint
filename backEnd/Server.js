@@ -718,3 +718,6 @@ app.get("/", (req, res) =>
 app.listen(PORT, () => {
   console.log(`ðŸš€ Server running on port ${PORT}`);
 });
+
+
+export default app;
