@@ -19,7 +19,7 @@ const EmergencyContact = () => {
           {open && (
             <>
               <motion.a
-                href="https://wa.me/+8801878666388"
+                href="#"
                 target="_blank"
                 rel="noopener noreferrer"
                 variants={iconVariants}
@@ -32,7 +32,7 @@ const EmergencyContact = () => {
               </motion.a>
 
               <motion.a
-                href="http://t.me/shuvomridha02"
+                href="#"
                 target="_blank"
                 rel="noopener noreferrer"
                 variants={iconVariants}

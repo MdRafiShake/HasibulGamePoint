@@ -59,7 +59,7 @@ export default function WelcomeAnimation() {
               }}
             >
               <img
-                src="../public/hgplogo.jpg"
+                src="../public/etopup.png"
                 className="w-[15vw] 2xl:w-[10vw] rounded-full border-2 border-blue-500"
                 alt="Icon"
                 onLoad={() => {

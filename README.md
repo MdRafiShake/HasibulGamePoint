@@ -1,4 +1,4 @@
-# 🎮 Hasibul Game Point
+# 🎮 E-topUps
 
 A modern Game Top-Up Agency platform designed to manage game currency purchases, top-up requests, and customer interactions in a fast, simple, and scalable way.
 
@@ -8,7 +8,7 @@ This is my first real client-based project, built with full-stack web technologi
 
 ## 📌 Project Overview
 
-**Hasibul Game Point** is a web application where users can:
+**E-topUps** is a web application where users can:
 
 - Browse available game top-up services  
 - Request in-game currency top-ups  
@@ -104,4 +104,4 @@ npm run dev
 ## 📄 License
 
 This project is developed for client use and portfolio demonstration purposes.  
-All rights reserved © 2026 Hasibul Game Point.
+All rights reserved © 2026 E-topUps.

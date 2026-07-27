@@ -31,7 +31,7 @@ export default function Footer() {
       <div className="flex flex-col md:flex-row justify-between items-center gap-8 mb-10">
         {/* Left: Title + Social Icons */}
         <div className="flex flex-col items-center md:items-start gap-4">
-          <h2 className="text-2xl md:text-3xl font-bold">Hasibul Game Point</h2>
+          <h2 className="text-2xl md:text-3xl font-bold">E-topUps</h2>
           <div className="flex gap-4 text-2xl mt-2">
             {socialLinksLeft.map((link, index) => (
               <a

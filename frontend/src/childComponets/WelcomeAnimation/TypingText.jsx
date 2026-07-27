@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 
 function TypingText() {
-  const fullText = "Hasibul Game Point";
+  const fullText = "E-topUps";
   const [text, setText] = useState("");
 
   

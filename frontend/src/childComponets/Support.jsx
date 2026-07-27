@@ -20,17 +20,17 @@ const Support = () => {
         {/* Gaming Top-Up Article */}
         <div className="w-full bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950 text-slate-100 rounded-2xl shadow-lg border border-white/10 p-6">
           <h2 className="text-3xl font-bold mb-4">
-            🎮 Hasibul Game Point Top-Up Services
+            🎮 E-topUps Top-Up Services
           </h2>
           <p className="mb-4">
-            Welcome to <strong>Hasibul Game Point</strong>, your ultimate
+            Welcome to <strong>E-topUps</strong>, your ultimate
             destination for seamless gaming top-ups and digital credits. Whether
             you're a casual gamer or a competitive player, we offer a wide range
             of services to enhance your gaming experience.
           </p>
 
           <h3 className="text-2xl font-semibold mt-4 mb-2">
-            Why Choose Hasibul Game Point?
+            Why Choose E-topUps?
           </h3>
           <ul className="list-disc ml-6 mb-4 text-slate-300">
             <li>Instant Delivery: Top-ups completed in minutes.</li>
@@ -101,7 +101,7 @@ const Support = () => {
           </ul>
 
           <p className="text-slate-300">
-            <strong>Hasibul Game Point</strong> ensures every top-up is{" "}
+            <strong>E-topUps</strong> ensures every top-up is{" "}
             <strong>fast, secure, and reliable</strong>. Start today and elevate
             your gaming experience with our trusted top-up services!
           </p>
@@ -215,7 +215,7 @@ const Support = () => {
 
           <h3 className="text-2xl font-semibold mt-4 mb-2">Service Type</h3>
           <p className="text-slate-300 mb-2">
-            Hasibul Game Point provides digital game top-ups, in-game
+            E-topUps provides digital game top-ups, in-game
             currencies, diamonds, UC, CP, and various gift card services. All
             products are delivered as digital redeem codes or instant top-ups.
           </p>
@@ -290,7 +290,7 @@ const Support = () => {
 
           <h3 className="text-2xl font-semibold mt-4 mb-2">Changes</h3>
           <p className="text-slate-300 mb-2">
-            Hasibul Game Point reserves the right to modify, amend, or update
+            E-topUps reserves the right to modify, amend, or update
             these terms at any time. Updated terms are effective immediately
             upon publication.
           </p>

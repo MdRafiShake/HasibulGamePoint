@@ -38,7 +38,7 @@ const Navbar = () => {
       <Link to="/">
         <div className="logo flex justify-center items-center gap-[10px] ml-[0.5rem] lg:ml-[2rem]">
           <img
-            src="../public/hgplogo.jpg"
+            src="../public/etopup.png"
             alt=""
             className="w-[50px] lg:w-[70px] 2xl:w-[110px] rounded-full border-2 border-blue-500"
           />
@@ -47,7 +47,7 @@ const Navbar = () => {
             id="logoText"
             className="text-md lg:text-xl 2xl:text-2xl font-bold"
           >
-            <h1>Hasibul Game Point</h1>
+            <h1>E-topUps</h1>
             <p className="text-[10px] lg:text-sm font-sans text-gray-400">
               Fast top‑ups • Trusted service
             </p>

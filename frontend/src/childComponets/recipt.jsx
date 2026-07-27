@@ -80,7 +80,7 @@ const Receipt = forwardRef(({ order }, ref) => {
               }}
             />
             <h1 style={{ margin: 0, fontSize: "22px", color: "#1E3A8A" }}>
-              Hasibul Game Point
+              E-topUps
             </h1>
           </div>
           <h2
